@@ -1,0 +1,26 @@
+
+# Python virtual environment
+dashboard/.venv/
+
+# Python cache
+dashboard/__pycache__/
+*.pyc
+
+# Java Maven build files
+cyberattack-detection/target/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# IDE files
+.idea/
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
